@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Patentforest — AI-powered prior-art search, IP landscaping and examination simulation</title>
-<meta name="description" content="Patentforest is a prior-art search service for R&amp;D teams, IP departments and patent firms. It searches prior art for your claims or specification, maps the IP landscape and runs an examination simulation (overlap and leap analysis), organized in the same X / Y / A categories as an International Search Report.">
+<title>Patentforest — From prior-art search and analysis to cross-field ideas</title>
+<meta name="description" content="Patentforest is a platform for R&amp;D and IP teams, with three products: Verify for prior-art search and analysis on your own inventions, Axe for prior-art search and analysis on other companies' patent publications, and Seed for cross-field idea generation.">
 <link rel="canonical" href="https://patentforest.com/">
 <link rel="alternate" hreflang="en" href="https://patentforest.com/">
 <link rel="alternate" hreflang="ja" href="https://patentforest.com/ja/">
 <link rel="alternate" hreflang="x-default" href="https://patentforest.com/">
 <meta property="og:title" content="Patentforest">
-<meta property="og:description" content="AI-powered prior-art search, IP landscaping and examination simulation. Organized in the same X / Y / A categories as an ISR.">
+<meta property="og:description" content="Less time searching, more time thinking. From prior-art search and analysis to cross-field ideas. A platform for R&amp;D and IP teams.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://patentforest.com/">
 <meta property="og:image" content="https://patentforest.com/assets/video/case-oxyhalide-poster.jpg">
@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=36">
-<link rel="stylesheet" href="assets/home.css?v=2">
+<link rel="stylesheet" href="assets/styles.css?v=38">
+<link rel="stylesheet" href="assets/home.css?v=5">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="v2">
@@ -28,14 +28,15 @@
   <div class="wrap">
     <a class="logo" href="#top"><img src="assets/logo-on-dark.png" alt="Patentforest"></a>
     <nav>
+      <a class="hide-sm" href="#products">Products</a>
       <a class="hide-sm" href="#accuracy">Accuracy</a>
-      <a class="hide-sm" href="#services">Services</a>
+      <a class="hide-sm" href="#usage">How to use</a>
+      <a class="hide-sm" href="#coverage">Coverage</a>
       <a class="hide-sm" href="#trust">Security</a>
-      <a class="hide-sm" href="#plans">Plans</a>
-      <a class="hide-sm" href="#faq">FAQ</a>
+      <a class="hide-sm" href="#trial">Trial</a>
       <a class="for-pa" href="attorney/" data-attorney-gate>For patent attorneys</a>
       <a class="lang" href="ja/" hreflang="ja" lang="ja">日本語</a>
-      <a class="btn" href="#plans">Free trial</a>
+      <a class="btn login" href="https://app.patentforest.com/?lang=en">Sign in</a>
     </nav>
   </div>
 </header>
@@ -45,12 +46,17 @@
 <section class="h-hero">
   <canvas aria-hidden="true"></canvas>
   <div class="wrap">
-    <p class="h-eyebrow rv">A prior-art search service for R&amp;D teams, IP departments and patent firms</p>
-    <h1 class="rv d1">AI-powered <span class="nw">prior-art</span> search and <em class="grad">examination simulation.</em></h1>
-    <p class="tagline rv d2">Prior-art search and analysis from claims or a specification, a goal, or a product spec.</p>
-    <p class="lead rv d2">Organized in the same X / Y / A categories as an International Search Report (ISR).</p>
+    <p class="h-eyebrow rv">A platform for R&amp;D and IP teams</p>
+    <h1 class="rv d1">Less time searching.<br class="br-wide"> <em class="grad">More time thinking.</em></h1>
+    <p class="tagline rv d2">From prior-art search and analysis to ideas drawn from other fields.</p>
+    <ul class="h-prods rv d2">
+      <li><a href="#verify"><span class="tile-logo" aria-hidden="true">V</span><span><b>Verify</b><small>Prior-art search and analysis on your own inventions</small></span></a></li>
+      <li><a href="#axe"><span class="tile-logo" aria-hidden="true">A</span><span><b>Axe</b><small>Prior-art search and analysis on other companies' publications</small></span></a></li>
+      <li><a href="#seed"><span class="tile-logo" aria-hidden="true">S</span><span><b>Seed</b><small>Cross-field idea generation</small></span></a></li>
+    </ul>
     <div class="h-btns rv d3">
-      <a class="h-btn fill" href="mailto:info@patentforest.com?subject=Patentforest%20free%20trial">▶ Try it free</a>
+      <a class="h-btn fill" href="mailto:info@patentforest.com?subject=Patentforest%20trial">▶ Try it free</a>
+      <a class="h-btn line" href="https://app.patentforest.com/?lang=en">Sign in</a>
     </div>
   </div>
   <span class="h-scroll" aria-hidden="true"></span>
@@ -63,103 +69,156 @@
   </div>
 </div>
 
-<section class="vision h-how">
+<section id="products" class="h-svc">
   <div class="wrap">
     <div class="h-head rv">
-      <p class="h-eyebrow">How it works</p>
-      <h2 class="h-title">Verify, Seed and Clear <br class="br-wide"><span>run on the same analysis algorithms.</span></h2>
+      <p class="h-eyebrow">Products</p>
+      <h2 class="h-title">What the three products solve</h2>
+      <p class="h-sub">Pre-filing searches, searches on other companies' publications, and exploring research themes. Use the product that fits the job.</p>
     </div>
-    <div class="lanes rv" role="img" aria-label="Patentforest flow. Three entry points: Verify (validation) takes claims or a specification, Seed (ideation) takes a goal, Clear (preliminary clearance search) takes a product spec. Each runs through the search algorithm (prior-art search, mapping and positioning) and the examination algorithm (examination simulation), and ends in a visual report. Patentforest does not judge patentability or infringement. Please consult a patent attorney.">
-      <p class="lanes-cap">How Patentforest processes your input</p>
-      <div class="eng">
-        <div class="eng-in">
-          <p class="fl-name"><b>Verify</b><small>Validation</small></p><span class="eng-box in"><svg class="fl-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5"/><path d="M8.5 13h7"/><path d="M8.5 17h7"/></svg><i>Claims or specification</i></span>
-          <p class="fl-name"><b>Seed</b><small>Ideation</small></p><span class="eng-box in"><svg class="fl-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5V11"/><path d="M12 11C12 7 9.3 4.5 4.5 4.5c0 4 2.7 6.5 7.5 6.5z"/><path d="M12 11c0-4 2.7-6.5 7.5-6.5 0 4-2.7 6.5-7.5 6.5z"/></svg><i>Goal</i></span>
-          <p class="fl-name"><b>Clear</b><small>Pre-clearance</small></p><span class="eng-box in"><svg class="fl-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 7.5 12 2.5l-9 5v9l9 5 9-5z"/><path d="M3 7.5l9 5 9-5"/><path d="M12 12.5v9"/></svg><i>Product spec</i></span>
-        </div>
-        <div class="eng-arrow" aria-hidden="true"></div>
-        <div class="eng-grp">
-          <p class="eng-h"><svg class="eng-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Search algorithm</p>
-          <div class="eng-boxes"><span class="eng-box"><b>Prior-art search</b></span><span class="eng-box"><b>Mapping</b><small>Positioning</small></span></div>
-        </div>
-        <div class="eng-arrow" aria-hidden="true"></div>
-        <div class="eng-grp eng-core">
-          <p class="eng-h"><svg class="eng-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17.5" rx="2"/><path d="M9 4V2.5h6V4"/><path d="m8.5 13 2.5 2.5 4.5-5"/></svg>Examination algorithm</p>
-          <div class="eng-boxes"><span class="eng-box"><b>Examination simulation</b></span></div>
-        </div>
-        <div class="eng-arrow" aria-hidden="true"></div>
-        <div class="eng-out"><span class="eng-box end"><b>Visual report</b></span></div>
+    <div class="h-tiles">
+    <article class="h-tile prod rv" id="verify">
+      <div class="tile-head">
+        <div class="tile-badge"><span class="tile-logo" aria-hidden="true">V</span><div><b>Verify</b><small>Prior-art search and analysis on your own inventions</small></div></div>
+        <h3>Pinpoint prior-art search. Disclosure and similarity, listed for each technical element.</h3>
+        <div class="prob"><p class="lbl">The problem</p><p>Even for skilled searchers, searching, sorting and comparing take a lot of time. Foreign-language documents and unfamiliar fields are hard to cover.</p></div>
       </div>
-      <p class="lanes-note">Patentforest does not judge patentability or infringement. Please consult a patent attorney.</p>
+      <div class="prod-lists">
+        <div><p class="lbl">What Verify does</p><ul><li>Builds a high-accuracy comparison with the prior art</li><li>Selects closely matching prior art with its own search engine</li><li>Structures the technology recited in the claims into an element list</li></ul></div>
+        <div><p class="lbl">Where Verify helps</p><ul><li>Better invention ideas</li><li>Lower IP costs</li><li>A shared platform for R&amp;D and IP teams</li></ul></div>
+      </div>
+    </article>
+    <article class="h-tile prod rv" id="axe">
+      <div class="tile-head">
+        <div class="tile-badge"><span class="tile-logo" aria-hidden="true">A</span><div><b>Axe</b><small>Prior-art search and analysis on other companies' publications</small></div></div>
+        <h3>One publication number lists the prior art before the priority date and the claims it discloses.</h3>
+        <div class="prob"><p class="lbl">The problem</p><p>Searching other companies' publications means finding documents older than the priority date and comparing them claim by claim, which takes a lot of time. Covering every claim in a limited period is hard.</p></div>
+      </div>
+      <div class="prod-lists">
+        <div><p class="lbl">What Axe does</p><ul><li>Lists, for each document, the claims it discloses, with the disclosing passages</li><li>Selects prior art older than the priority date with its own search engine</li><li>Fetches the claims, priority date and applicant from the publication number</li></ul></div>
+        <div><p class="lbl">Where Axe helps</p><ul><li>A faster start to a search</li><li>Lower search costs</li><li>A document list with disclosing passages, ready to share</li></ul></div>
+      </div>
+    </article>
+    <article class="h-tile prod rv" id="seed">
+      <div class="tile-head">
+        <div class="tile-badge"><span class="tile-logo" aria-hidden="true">S</span><div><b>Seed</b><small>Cross-field idea generation</small></div></div>
+        <h3>Themes beyond incremental improvement, drawn from patents in other fields.</h3>
+        <div class="prob"><p class="lbl">The problem</p><p>Research themes tend to gather around performance and cost improvements, in areas crowded with competitors' patents. Even when other fields hold clues, patents outside your own specialty are hard to cover.</p></div>
+      </div>
+      <div class="prod-lists">
+        <div><p class="lbl">What Seed does</p><ul><li>Builds idea proposals that combine technical elements from other fields</li><li>Selects patents from up to five other fields and lists their elements</li><li>Researches what you want to achieve in scientific papers and identifies the key elements</li></ul></div>
+        <div><p class="lbl">Where Seed helps</p><ul><li>Exploring research themes beyond incremental improvement</li><li>Knowledge from unfamiliar fields as material for ideas</li><li>Ideas with sources you can trace</li></ul></div>
+      </div>
+    </article>
     </div>
+  </div>
+</section>
+
+<section id="screen" class="h-scr">
+  <div class="wrap">
+    <div class="h-head rv">
+      <p class="h-eyebrow">Screen</p>
+      <h2 class="h-title">The Verify screen</h2>
+      <p class="h-sub">The Result view shows the claim elements, the prior-art element list and the disclosing passages on one screen.</p>
+    </div>
+    <div class="scr rv" role="img" aria-label="Diagram of the Verify Result view: 1 elements of the claims, 2 prior-art element list, 3 disclosing passage in the document text.">
+      <div class="scr-bar">
+        <span class="scr-name">Verify</span>
+        <span class="tab">Input</span><span class="tab">Run</span><span class="tab">Landscape</span><span class="tab on">Result</span><span class="tab">Database</span><span class="tab">Report</span>
+      </div>
+      <div class="scr-body">
+        <div class="pane"><span class="pin">1</span><div class="clip fade">
+          <h5>Own Claims</h5>
+          <p class="cl"><b>Claim 1</b><span class="dimt">Independent claim, formula F1</span></p>
+          <div class="chem"><img src="assets/verify-structure.png" alt="Structural formula in the claim"></div>
+          <ul class="tree">
+            <li class="sel"><span class="el a">a</span><span class="tg">Skeleton</span>Compound of formula F1</li>
+            <li><span class="el b">b</span><span class="tg">Limitation</span>Ring A: bonded to the skeleton through a C or N atom</li>
+            <li><span class="el c">c</span><span class="tg">Limitation</span>Y: unsubstituted carbon chain (length 1–2)</li>
+            <li><span class="el d">d</span><span class="tg">Limitation</span>Ring A_Y_Ring B: one of the following</li>
+          </ul>
+        </div></div>
+        <div class="pane"><span class="pin">2</span><div class="clip fade">
+          <h5>Prior-Art Element List</h5>
+          <p class="cl"><b>D1</b>Prior-art document</p>
+          <table class="srows">
+            <tr><th class="sc-loc">Where</th><th class="sc-el">Element</th><th>Summary</th></tr>
+            <tr class="sel"><td>Claim 1</td><td><span class="el a">a</span></td><td>Skeleton of the formula<span class="rng">Same scope</span></td></tr>
+            <tr><td>Claim 1</td><td><span class="el b">b</span></td><td>Ring A<span class="rng">Narrower in the document</span></td></tr>
+            <tr><td>Claim 1</td><td><span class="el c">c</span></td><td>Y<span class="rng">Same scope</span></td></tr>
+            <tr><td>Claim 1</td><td><span class="el d">d</span></td><td>Definition of the substituents<span class="rng">Within the claimed scope</span></td></tr>
+            <tr><td>Claim 1</td><td><span class="el e">e</span></td><td>Pharmaceutically acceptable salt thereof</td></tr>
+            <tr><td>Claim 1</td><td><span class="el g">g</span></td><td>X is a carbon atom</td></tr>
+          </table>
+        </div></div>
+        <div class="col3">
+          <div class="pane doc"><span class="pin">3</span><div class="clip fade">
+            <h5>D1　Document text</h5>
+            <p class="ctx">[0245] The coupling reaction …</p>
+            <div class="hl">
+              <div class="els"><b>[claim 1]</b><span class="el a">a</span><span class="el b">b</span><span class="el c">c</span><span class="el d">d</span><span class="el e">e</span><span class="el g">g</span></div>
+              Formula I: (Wherein ring A is … R1a, R2a, R3a, R1b, R2b, and R3b are each independently a hydrogen atom, a halogen atom, a lower alkyl group, a halo-lower alkyl group, a lower alkoxy group, or a phenyl group; Ring B is …
+            </div>
+          </div></div>
+          <div class="pane res">
+            <p><span class="dimt">D1 a</span><span class="chipd">Disclosed</span></p>
+            <p class="res-t">A structure check by code confirmed that the skeleton of the document’s general formula lies within the claimed scope.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scr-legend rv">
+      <div><span class="pin">1</span>Structures the technology recited in the claims into an element list</div>
+      <div><span class="pin">2</span>Compares the prior-art elements with each claim element</div>
+      <div><span class="pin">3</span>Shows the disclosing passage in the original text</div>
+    </div>
+    <p class="scr-memo rv">Diagram based on the screen (some items omitted)</p>
   </div>
 </section>
 
 <section id="accuracy" class="h-acc">
   <div class="wrap">
     <div class="h-head rv">
-      <p class="h-eyebrow">Algorithm</p>
-      <h2 class="h-title">Examination algorithm accuracy</h2>
-      <p class="h-sub">All PCT ISR X claims matched; 94% agreement overall</p>
+      <p class="h-eyebrow">Accuracy</p>
+      <h2 class="h-title">Analysis accuracy</h2>
+      <p class="h-sub">We compared Patentforest's results with the International Search Reports (ISR) for 52 claims in 5 international applications (internal validation).</p>
     </div>
     <div class="h-stats rv">
-      <div class="h-stat"><div class="v grad" data-count="100">100<small>%</small></div><p>Agreement on ISR X claims (42/42)</p></div>
-      <div class="h-stat"><div class="v grad" data-count="70">70<small>%</small></div><p>Agreement on ISR Y/A claims (7/10)</p></div>
-      <div class="h-stat"><div class="v grad" data-count="94">94<small>%</small></div><p>Overall agreement (49/52)</p></div>
+      <div class="h-stat"><div class="v grad" data-count="100">100<small>%</small></div><p>Agreement on claims where the ISR found a single document relevant (42/42)</p></div>
+      <div class="h-stat"><div class="v grad" data-count="94">94<small>%</small></div><p>Agreement across all 52 claims (49/52)</p></div>
+      <div class="h-stat"><div class="v grad" data-count="80">80<small>%</small></div><p>Share of ISR-cited documents found in the top 50 search results</p></div>
     </div>
-    <p class="note">* Y/A accuracy continues to improve through an expanded technical library and ontology engine. Results may contain errors.<br>
-    Internal study.</p>
+    <p class="note">The analysis is designed to err on the cautious side so that nothing is missed. These figures come from internal validation and do not guarantee actual examination results. Agreement on claims involving combinations of documents was 7/10 and keeps improving as the technical library grows. What Patentforest provides is prior-art search results and comparison material.</p>
   </div>
 </section>
 
-<section id="services" class="h-svc">
+<section id="usage" class="h-use">
   <div class="wrap">
     <div class="h-head rv">
-      <p class="h-eyebrow">Services</p>
-      <h2 class="h-title">Three services</h2>
-      <p class="h-sub">Start from claims or a specification, a goal or a product spec.</p>
+      <h2 class="h-title">How to use</h2>
     </div>
-    <div class="h-tiles">
-    <article class="h-tile wide rv" id="verify">
-      <div class="tile-head">
-        <div class="tile-badge"><span class="tile-logo" aria-hidden="true">V</span><div><b>Verify</b><small>Validation</small></div></div>
-        <h3>Examination simulation</h3>
-        <p>Enter claims or a specification. Patentforest searches and analyzes prior art and organizes it in the same X / Y / A categories as an International Search Report (ISR).</p>
-      </div>
-      <ol class="h-feats">
-        <li><b>Prior-art search</b>80% of ISR-cited documents appear in the top 50 results (internal study)</li>
-        <li><b>Mapping</b>Shows where your technology sits on a patent map</li>
-        <li><b>Overlap check</b>Scores the overlap of single documents against your claims</li>
-        <li><b>Leap check</b>Scores the leap from multiple documents against your claims</li>
-        <li><b>X / Y / A categories</b>Organized in the same X / Y / A categories as an International Search Report (ISR)</li>
-        <li><b>Technical search report</b>Shows claims, analysis and prior art in 3 columns</li>
-        <li><b>Next steps</b>Feed results back to inventors or claim-drafting AI (Patentforest does not draft claims or responses.)</li>
-      </ol>
-    </article>
-    <article class="h-tile wide side rv" id="seed">
-      <div class="tile-head">
-        <div class="tile-badge"><span class="tile-logo" aria-hidden="true">S</span><div><b>Seed</b><small>Ideation</small></div><span class="svc-tag">Coming soon</span></div>
-        <h3>Seed ideas</h3>
-        <p>Enter what you want to do. Seed looks for ideas in a different direction from improving existing products (better performance, lower cost), by combining a wide range of elements.</p>
-      </div>
-      <ol class="h-feats">
-        <li><b>Goal input</b>Enter the problem you want to solve</li>
-        <li><b>Idea generation</b>Combines a wide range of elements into ideas</li>
-        <li><b>To Verify</b>Send the chosen idea straight to examination simulation</li>
-      </ol>
-    </article>
-    <article class="h-tile wide side rv" id="clear">
-      <div class="tile-head">
-        <div class="tile-badge"><span class="tile-logo" aria-hidden="true">C</span><div><b>Clear</b><small>Preliminary clearance search</small></div><span class="svc-tag">Coming soon</span></div>
-        <h3>Third-party patent search from a product spec</h3>
-        <p>Enter your product spec, and Clear lists similar third-party patents, organized in X / A categories.</p>
-      </div>
-      <ol class="h-feats">
-        <li><b>Patent search</b>Searches third-party patents from your product spec.</li>
-        <li><b>Mapping and similarity list</b>Maps the third-party patents found and lists the similar ones.</li>
-        <li><b>X / A simulation</b>Organizes the similar patents in X / A categories. Clear does not judge infringement.</li>
-      </ol>
-    </article>
+    <div class="h-steps rv">
+      <div><p class="step-prod"><span class="tile-logo" aria-hidden="true">V</span>Verify</p><ol><li>Enter claims (a specification can be attached)</li><li>Search the prior art</li><li>Check the number of documents and run</li><li>Review the results and the comparison table</li><li>Save the report as a PDF</li></ol></div>
+      <div><p class="step-prod"><span class="tile-logo" aria-hidden="true">A</span>Axe</p><ol><li>Enter a publication number</li><li>Confirm the technical field</li><li>Run the analysis</li><li>Review the list by document</li><li>Save the report as a PDF</li></ol></div>
+      <div><p class="step-prod"><span class="tile-logo" aria-hidden="true">S</span>Seed</p><ol><li>Enter what you want to achieve and, optionally, other fields</li><li>Run the analysis</li><li>Review the idea proposals</li><li>Save the results as a PDF</li></ol></div>
+    </div>
+  </div>
+</section>
+
+<section id="coverage" class="h-cov">
+  <div class="wrap">
+    <div class="h-head rv">
+      <h2 class="h-title">Coverage</h2>
+    </div>
+    <dl class="h-cov-list rv">
+      <div><dt>Electrochemistry</dt><dd>Lithium-ion batteries, all-solid-state batteries, lithium–sulfur batteries, fuel cells (including SOFC), water electrolysis</dd></div>
+      <div><dt>Robot control</dt><dd>Industrial robots and humanoids, control and regulation systems</dd></div>
+      <div><dt>Drones</dt><dd>Drones and UAVs</dd></div>
+      <div><dt>Other</dt><dd>Pharmaceuticals (small-molecule compounds, pharmaceutical compositions), polymers, autonomous driving and ADAS, digital data processing, CCS, catalysts and exhaust treatment, nuclear fusion</dd></div>
+    </dl>
+    <div class="h-cov-notes rv">
+      <p>A new technical field can be added in about a week. Searches cover public data from Google Patents. Publications with English claims and specifications (US, European patents (EP), international publications (WO) published in English, and so on) are covered in full text; for others (Japan, China and so on), the English abstract and the US family members are covered. Claims can be entered in Japanese or English.</p>
+      <p>Claims containing chemical structures are handled by the ChemRead product license (it reads structures in images, PDFs and Word files with AI and matches them against compounds, general formulas and polymers in the prior art).</p>
     </div>
   </div>
 </section>
@@ -167,46 +226,74 @@
 <section id="trust" class="h-sec">
   <div class="wrap">
     <div class="h-head rv">
-      <p class="h-eyebrow">Security</p>
-      <h2 class="h-title">Security measures</h2>
-      <p class="h-sub">Designed for unfiled inventions</p>
+      <h2 class="h-title">Security</h2>
+      <p class="h-sub">Storage, transfer and deletion are designed on the assumption that we handle unfiled inventions.</p>
     </div>
-    <p class="h-sec-cap rv">Confidentiality</p>
     <ul class="h-sec-grid rv">
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9.5z"/></svg>Runs on AWS, Tokyo region</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>Claude and OpenAI APIs used under Zero Data Retention: inputs and outputs are neither stored nor used for training</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5"/><path d="M3.5 3.5l17 17"/></svg>Inventions are not written to logs</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>Results are deleted 30 minutes after processing</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6.5v5c0 4.6 3.4 8.4 8 9.5 4.6-1.1 8-4.9 8-9.5v-5z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.6"/></svg>Partnership with a security provider</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9.5z"/></svg><b>Tokyo region</b>Runs on Google Cloud</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg><b>ZDR in progress</b>Contracts with Claude and OpenAI under way</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5"/><path d="M3.5 3.5l17 17"/></svg><b>Not in logs</b>Invention content is never logged</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg><b>Deleted in 30–60 minutes</b>Entered inventions and analysis results</li>
     </ul>
+    <p class="h-sec-warn rv">During the trial, please do not enter new inventions (inventions not yet filed).</p>
+
+    <h3 class="h-sec-h rv">Hold no data, delete it fast</h3>
+    <div class="h-table rv">
+      <table>
+        <thead><tr><th>Data</th><th>Where it is kept</th><th>When it is deleted</th></tr></thead>
+        <tbody>
+          <tr><td>Entered inventions (claims, specifications, structure images, prior art)</td><td data-l="Kept: ">Server memory only (never written to disk)</td><td data-l="Deleted: ">30–60 minutes after the last operation</td></tr>
+          <tr><td>Analysis results</td><td data-l="Kept: ">Server</td><td data-l="Deleted: ">30–60 minutes after the last operation</td></tr>
+          <tr><td>Reports, element tables, ISR, trees, landscapes, annotated documents, translations</td><td data-l="Kept: ">Server</td><td data-l="Deleted: ">At sign-out; while signed in, 30–60 minutes after the last operation</td></tr>
+          <tr><td>Questions about using the app (AI chat)</td><td data-l="Kept: ">Screen memory only (not stored on the server)</td><td data-l="Deleted: ">When the screen is closed or at sign-out</td></tr>
+          <tr><td>When an anomaly is detected</td><td data-l="Kept: ">—</td><td data-l="Deleted: ">Data in use is erased on the spot</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="h-sec-note rv">Exception: only the search terms (keywords) generated from the claims remain for 180 days as search records, because of how Google Cloud (BigQuery) works. No third party can access them, and we do not look at them.</p>
+
+    <h3 class="h-sec-h rv">Other measures</h3>
+    <ul class="h-sec-list rv">
+      <li>Runs in the Google Cloud Tokyo region. Google Cloud Armor protects the entry point, and traffic is encrypted with TLS</li>
+      <li>Invention content is never logged</li>
+      <li>Uses the Claude and OpenAI APIs (ZDR contracts in progress). Inputs and outputs are not used for training (they may be retained for the period set in each provider's terms to monitor misuse). We do not use them for training either</li>
+      <li>Each company signs in with its own account, and only that company can view its cases and results. Our operators cannot open them from the app's screens either. We provide a monthly record of who opened what, and when</li>
+      <li>Sources that keep attempting unauthorized access are blocked automatically. When an anomaly is detected, the system sends a notification and stops itself at the same time</li>
+      <li>Container images, settings and the running app are scanned automatically on every change</li>
+    </ul>
+    <p class="h-sec-note rv">A detailed security checklist comes with our product brochure; please contact <a href="mailto:info@patentforest.com">info@patentforest.com</a>.</p>
+
+    <div class="h-why rv">
+      <p class="h-why-q">Why stop and erase even on a false alarm</p>
+      <p>AI-driven cyberattacks are increasing, and their speed and volume now outpace human response. Patentforest handles unfiled inventions. To prevent any leak, we put safety first: we hold as little data as possible and stop and erase at the first sign of trouble. The system may stop and erase even on a false alarm; in that case, analyses in progress need to be run again. Recovery after a stop may take time.</p>
+    </div>
   </div>
 </section>
 
-<section id="faq" class="h-faq">
+<section id="trial" class="h-cta">
   <div class="wrap">
     <div class="h-head rv">
-      <p class="h-eyebrow">FAQ</p>
-      <h2 class="h-title">Frequently asked questions</h2>
+      <h2 class="h-title">Trial</h2>
     </div>
-    <div class="h-qa rv">
-      <details><summary>Can Patentforest judge novelty and inventive step, or give a patent opinion?</summary><p>No. Patentforest does not judge novelty or inventive step, and does not give patent opinions. Use the overlap score as input when considering novelty, and the leap score when considering inventive step. For a judgment or opinion, please consult a patent attorney.</p></details>
-      <details><summary>What is the examination simulation?</summary><p>Overlap and leap are scored against your claims from single and multiple prior-art documents, and results are organized in the same X / Y / A categories as an International Search Report (ISR). It does not guarantee the outcome of an actual examination.</p></details>
+    <ol class="h-flow rv">
+      <li>Agree to the trial license agreement</li>
+      <li>Your company account is opened</li>
+      <li>An administrator invites members</li>
+      <li>Sign in and start</li>
+    </ol>
+    <p class="h-cta-text rv">Try Verify, Axe and Seed with free credits. If your internal security review needs more runs, please let us know.</p>
+    <p class="h-cta-warn rv">During the trial, please do not enter new inventions (inventions not yet filed).</p>
+    <div class="h-btns rv">
+      <a class="h-btn fill" href="mailto:info@patentforest.com?subject=Patentforest%20trial">Ask about the trial</a>
+      <a class="h-btn line" href="https://app.patentforest.com/?lang=en">Sign in</a>
     </div>
-  </div>
-</section>
 
-<section id="plans" class="h-cta">
-  <div class="wrap">
-    <div class="h-head rv">
-      <span class="pill-teal">COMING SOON</span>
-      <h2 class="h-title">Launching Dec 2026</h2>
-      <p class="h-sub">Free trial sign-ups open soon.</p>
-    </div>
+    <h3 class="h-cta-h rv" id="plans">Offerings</h3>
     <div class="h-plans rv">
-      <div><p class="label">Plan</p><h3>SaaS</h3><p>Runs in the browser. Enter a claim to get search, analysis and a report.</p></div>
-      <div><p class="label">Plan</p><h3>On-premises</h3><p>Runs on your own servers. Comes with a technical library and ontology engine that you can extend for your domains.</p></div>
+      <div><h3>SaaS edition</h3><p>Used from a browser. Just enter claims, and it handles everything from search and analysis to the report.</p></div>
+      <div><h3>On-premises edition</h3><p>Runs in your own server environment. The technical library and analysis rules can be extended to fit your technical fields.</p></div>
+      <div><h3>Product licenses</h3><p class="lic">Verify · Axe · Seed<span>+ ChemRead</span></p><p>ChemRead: a tool that reads chemical structures in inventions and prior art</p></div>
     </div>
-    <div class="h-btns rv"><a class="h-btn fill" href="mailto:info@patentforest.com?subject=Patentforest%20free%20trial">Ask about the free trial</a></div>
     <p class="contact">Contact: <a href="mailto:info@patentforest.com">info@patentforest.com</a></p>
   </div>
 </section>
@@ -221,7 +308,6 @@
   </div>
 </footer>
 
-<script src="assets/lightbox.js?v=3"></script>
 <script src="assets/attorney-gate.js?v=1"></script>
 <script src="assets/home.js?v=1"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e10f29641b3348acbeb93f11e4962444"}'></script><!-- End Cloudflare Web Analytics -->
