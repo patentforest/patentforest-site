@@ -628,3 +628,11 @@ body.gated main, body.gated footer { visibility: hidden; }
 .plans.p3 { grid-template-columns: repeat(3, 1fr); max-width: none; }
 @media (max-width: 900px) { .plans.p3 { grid-template-columns: 1fr; } .pa-flow { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .pa-flow { grid-template-columns: 1fr; } }
+
+/* 2026-12-09: header menu words never break across two lines. Until every link fits on one line, the section links
+   hide as they already do at 900px and below. Measured one-line widths: Japanese pages and the English attorney page
+   fit from about 1045px; the English top page from about 1114px. */
+.site-header .logo { flex: none; }
+.site-header nav a { white-space: nowrap; }
+@media (max-width: 1080px) { .site-header nav a.hide-sm { display: none; } }
+@media (max-width: 1140px) { html[lang="en"] body.v2 .site-header nav a.hide-sm { display: none; } }
