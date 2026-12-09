@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="ja" href="https://patentforest.com/ja/">
 <link rel="alternate" hreflang="x-default" href="https://patentforest.com/">
 <meta property="og:title" content="Patentforest">
-<meta property="og:description" content="調べる時間を、考える時間に。先行技術の調査・分析から異分野のアイデア創出まで。開発部と知財部のためのプラットフォーム。">
+<meta property="og:description" content="先行技術を調べ、次の発明を考える。先行技術の調査・分析から異分野のアイデア創出まで。開発部と知財部のためのプラットフォーム。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://patentforest.com/ja/">
 <meta property="og:image" content="https://patentforest.com/assets/video/case-oxyhalide-poster.jpg">
@@ -20,9 +20,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/styles.css?v=38">
 <link rel="stylesheet" href="../assets/home.css?v=5">
+<link rel="stylesheet" href="home-refresh.css?v=1">
 <script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="ja v2">
+<body class="ja v2 pf-home-refresh">
 
 <header class="site-header">
   <div class="wrap">
@@ -43,23 +44,33 @@
 
 <main id="top">
 
-<section class="h-hero">
-  <canvas aria-hidden="true"></canvas>
-  <div class="wrap">
-    <p class="h-eyebrow rv">開発部と知財部のためのプラットフォーム</p>
-    <h1 class="rv d1"><span class="nw">調べる時間を、</span><br class="br-wide"><em class="grad"><span class="nw">考える時間に。</span></em></h1>
-    <p class="tagline rv d2">先行技術の調査・分析から異分野のアイデア創出まで。</p>
-    <ul class="h-prods rv d2">
-      <li><a href="#verify"><span class="tile-logo" aria-hidden="true">V</span><span><b>Verify</b><small>自社発明に対する<br>先行技術調査・分析</small></span></a></li>
-      <li><a href="#axe"><span class="tile-logo" aria-hidden="true">A</span><span><b>Axe</b><small>他社公報に対する<br>先行技術調査・分析</small></span></a></li>
-      <li><a href="#seed"><span class="tile-logo" aria-hidden="true">S</span><span><b>Seed</b><small>異分野統合<br>アイデア創出</small></span></a></li>
-    </ul>
-    <div class="h-btns rv d3">
-      <a class="h-btn fill" href="mailto:info@patentforest.com?subject=Patentforest%20%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%AB">▶ 無料で試す</a>
-      <a class="h-btn line" href="https://app.patentforest.com/?lang=ja">ログイン</a>
+<section class="h-hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-lead">
+      <p class="h-eyebrow">開発部と知財部のためのプラットフォーム</p>
+      <h1 id="hero-title"><span>先行技術を調べ、</span><em><span>次の発明を考える。</span></em></h1>
+      <p class="tagline">先行技術の調査・分析から異分野のアイデア創出まで。</p>
+      <div class="h-btns">
+        <a class="h-btn fill" href="#trial">無料トライアルを見る <span aria-hidden="true">↓</span></a>
+        <a class="h-btn line" href="#products">製品を見る</a>
+      </div>
     </div>
+    <figure class="verify-preview" aria-labelledby="preview-title">
+      <figcaption class="preview-heading" id="preview-title"><b>Verify</b><span>早見表の例</span></figcaption>
+      <div class="preview-body">
+        <div class="preview-claim">
+          <img src="../assets/verify-structure.png" alt="請求項の構造式">
+          <div><b>請求項1と先行文献 D1</b><span>一般式 F1 の技術要素を対比</span></div>
+        </div>
+        <dl class="preview-compare">
+          <div><dt>一般式の骨格</dt><dd>同じ範囲</dd></div>
+          <div><dt>環A</dt><dd class="is-narrower">文献のほうが狭い</dd></div>
+          <div><dt>置換基の定義</dt><dd>本願の範囲内</dd></div>
+        </dl>
+        <a class="preview-link" href="#screen">早見表と開示箇所を見る <span aria-hidden="true">↓</span></a>
+      </div>
+    </figure>
   </div>
-  <span class="h-scroll" aria-hidden="true"></span>
 </section>
 
 <div class="pa-band">
@@ -72,8 +83,7 @@
 <section id="products" class="h-svc">
   <div class="wrap">
     <div class="h-head rv">
-      <p class="h-eyebrow">製品</p>
-      <h2 class="h-title">3つの製品で解決すること</h2>
+      <h2 class="h-title">目的に合わせて選べる3つの製品</h2>
       <p class="h-sub">出願前の調査、他社公報の調査、研究テーマの探索。目的ごとに製品を使い分けます。</p>
     </div>
     <div class="h-tiles">
@@ -81,34 +91,55 @@
       <div class="tile-head">
         <div class="tile-badge"><span class="tile-logo" aria-hidden="true">V</span><div><b>Verify</b><small>自社発明に対する先行技術調査・分析</small></div></div>
         <h3>先行文献をピンポイントで検索。技術要素ごとに、開示・類似をリスト化。</h3>
+      </div>
+      <dl class="product-flow">
+        <div><dt>入力</dt><dd>請求項（明細書の添付も可）</dd></div>
+        <div><dt>結果</dt><dd>先行文献と技術要素の対比</dd></div>
+      </dl>
+      <details class="product-details">
+        <summary>Verify の詳細</summary>
         <div class="prob"><p class="lbl">課題</p><p>先行技術調査では、スキルがあっても検索・分類・対比に多くの時間がかかります。外国語文献や専門外の分野にまでは手が回りにくいのが実情です。</p></div>
-      </div>
-      <div class="prod-lists">
-        <div><p class="lbl">Verify がすること</p><ul><li>先行技術との対比を高い精度で作成</li><li>独自検索エンジンで、合致度の高い先行文献を選定</li><li>請求項に記載された技術を構造化・要素リスト化</li></ul></div>
-        <div><p class="lbl">Verify が役に立つこと</p><ul><li>発明アイデアの品質向上</li><li>知財コストの低減</li><li>開発部と知財部の共通プラットフォーム</li></ul></div>
-      </div>
+        <div class="prod-lists">
+          <div><p class="lbl">Verify がすること</p><ul><li>先行技術との対比を高い精度で作成</li><li>独自検索エンジンで、合致度の高い先行文献を選定</li><li>請求項に記載された技術を構造化・要素リスト化</li></ul></div>
+          <div><p class="lbl">Verify が役に立つこと</p><ul><li>発明アイデアの品質向上</li><li>知財コストの低減</li><li>開発部と知財部の共通プラットフォーム</li></ul></div>
+        </div>
+      </details>
     </article>
     <article class="h-tile prod rv" id="axe">
       <div class="tile-head">
         <div class="tile-badge"><span class="tile-logo" aria-hidden="true">A</span><div><b>Axe</b><small>他社公報に対する先行技術調査・分析</small></div></div>
         <h3>公報番号ひとつで、優先日前の先行文献と開示のある請求項をリスト化。</h3>
+      </div>
+      <dl class="product-flow">
+        <div><dt>入力</dt><dd>他社公報の番号</dd></div>
+        <div><dt>結果</dt><dd>先行文献と請求項の開示箇所</dd></div>
+      </dl>
+      <details class="product-details">
+        <summary>Axe の詳細</summary>
         <div class="prob"><p class="lbl">課題</p><p>他社公報の調査では、優先日より前の文献を探し、請求項ごとに対比する作業に多くの時間がかかります。限られた期間で、すべての請求項まで調べきるのは難しいのが実情です。</p></div>
-      </div>
-      <div class="prod-lists">
-        <div><p class="lbl">Axe がすること</p><ul><li>文献ごとに、開示のある請求項を開示箇所つきで一覧化</li><li>独自検索エンジンで、優先日より前の先行文献を選定</li><li>公報番号から、請求項・優先日・出願人を自動取得</li></ul></div>
-        <div><p class="lbl">Axe が役に立つこと</p><ul><li>調査の初動を短縮</li><li>調査コストの低減</li><li>開示箇所つきで共有できる文献リスト</li></ul></div>
-      </div>
+        <div class="prod-lists">
+          <div><p class="lbl">Axe がすること</p><ul><li>文献ごとに、開示のある請求項を開示箇所つきで一覧化</li><li>独自検索エンジンで、優先日より前の先行文献を選定</li><li>公報番号から、請求項・優先日・出願人を自動取得</li></ul></div>
+          <div><p class="lbl">Axe が役に立つこと</p><ul><li>調査の初動を短縮</li><li>調査コストの低減</li><li>開示箇所つきで共有できる文献リスト</li></ul></div>
+        </div>
+      </details>
     </article>
     <article class="h-tile prod rv" id="seed">
       <div class="tile-head">
         <div class="tile-badge"><span class="tile-logo" aria-hidden="true">S</span><div><b>Seed</b><small>異分野統合アイデア創出</small></div></div>
         <h3>改良の延長ではないテーマを、異分野の特許から。</h3>
+      </div>
+      <dl class="product-flow">
+        <div><dt>入力</dt><dd>やりたいこと、異分野（任意）</dd></div>
+        <div><dt>結果</dt><dd>異分野の特許をもとにしたアイデア案</dd></div>
+      </dl>
+      <details class="product-details">
+        <summary>Seed の詳細</summary>
         <div class="prob"><p class="lbl">課題</p><p>研究テーマは性能やコストの改良に集まり、競合の特許が集中する領域に入りがちです。異分野に手がかりがあっても、専門外の特許までは調べきれないのが実情です。</p></div>
-      </div>
-      <div class="prod-lists">
-        <div><p class="lbl">Seed がすること</p><ul><li>異分野の技術要素を組み合わせたアイデア案を作成</li><li>最大5つの異分野から特許を選定し、要素リスト化</li><li>やりたいことを科学論文で調査し、鍵になる要素を特定</li></ul></div>
-        <div><p class="lbl">Seed が役に立つこと</p><ul><li>改良の延長ではない研究テーマの探索</li><li>専門外の分野の知見を、発想の材料に</li><li>出典をたどれる、根拠つきのアイデア</li></ul></div>
-      </div>
+        <div class="prod-lists">
+          <div><p class="lbl">Seed がすること</p><ul><li>異分野の技術要素を組み合わせたアイデア案を作成</li><li>最大5つの異分野から特許を選定し、要素リスト化</li><li>やりたいことを科学論文で調査し、鍵になる要素を特定</li></ul></div>
+          <div><p class="lbl">Seed が役に立つこと</p><ul><li>改良の延長ではない研究テーマの探索</li><li>専門外の分野の知見を、発想の材料に</li><li>出典をたどれる、根拠つきのアイデア</li></ul></div>
+        </div>
+      </details>
     </article>
     </div>
   </div>
@@ -117,9 +148,8 @@
 <section id="screen" class="h-scr">
   <div class="wrap">
     <div class="h-head rv">
-      <p class="h-eyebrow">画面</p>
-      <h2 class="h-title">Verify の画面</h2>
-      <p class="h-sub">早見表 — 請求項の要素、先行文献の要素リスト、開示箇所を1枚で確認できます。</p>
+      <h2 class="h-title">Verify の早見表</h2>
+      <p class="h-sub">請求項の要素、先行文献の要素リスト、開示箇所を1枚で確認できます。</p>
     </div>
     <div class="scr rv" role="img" aria-label="Verify の早見表の図。1 本願請求項の要素、2 先行文献要素リスト、3 文献の本文の開示箇所。">
       <div class="scr-bar">
@@ -179,8 +209,7 @@
 <section id="accuracy" class="h-acc">
   <div class="wrap">
     <div class="h-head rv">
-      <p class="h-eyebrow">精度</p>
-      <h2 class="h-title">分析の精度</h2>
+      <h2 class="h-title">国際調査報告との比較</h2>
       <p class="h-sub">国際出願5件・52項について、Patentforest の分析結果と国際調査報告（ISR）を比べました（社内検証）。</p>
     </div>
     <div class="h-stats rv">
