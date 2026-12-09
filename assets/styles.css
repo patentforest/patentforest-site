@@ -636,3 +636,14 @@ body.gated main, body.gated footer { visibility: hidden; }
 .site-header nav a { white-space: nowrap; }
 @media (max-width: 1080px) { .site-header nav a.hide-sm { display: none; } }
 @media (max-width: 1140px) { html[lang="en"] body.v2 .site-header nav a.hide-sm { display: none; } }
+
+/* 2026-12-09: small phones. Below 375px the header items no longer fit beside the logo.
+   360–374px: slimmer padding inside the language link and the sign-in button (text size unchanged).
+   Below 360px: the language link leaves the header and stays in the footer, as 一般向けページ already does below 430px. */
+@media (max-width: 374px) {
+  .site-header nav a.lang { padding: 4px 8px; }
+  .site-header nav a.btn.login { padding: 7px 12px; }
+}
+@media (max-width: 359px) {
+  .site-header nav a.lang { display: none; }
+}
