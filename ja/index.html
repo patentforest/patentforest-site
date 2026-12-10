@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" class="pf-home-document">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="ja" href="https://patentforest.com/ja/">
 <link rel="alternate" hreflang="x-default" href="https://patentforest.com/">
 <meta property="og:title" content="Patentforest">
-<meta property="og:description" content="先行技術を調べ、次の発明を考える。先行技術の調査・分析から異分野のアイデア創出まで。開発部と知財部のためのプラットフォーム。">
+<meta property="og:description" content="先行技術との違いを確かめる。異分野の特許から発想する。特許の検索・分析から、研究テーマの探索まで。開発部と知財部のためのプラットフォーム。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://patentforest.com/ja/">
 <meta property="og:image" content="https://patentforest.com/assets/video/case-oxyhalide-poster.jpg">
@@ -20,7 +20,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/styles.css?v=40">
 <link rel="stylesheet" href="../assets/home.css?v=5">
-<link rel="stylesheet" href="home-refresh.css?v=1">
+<link rel="stylesheet" href="home-refresh.css?v=18">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="ja v2 pf-home-refresh">
@@ -31,8 +31,6 @@
     <nav>
       <a class="hide-sm" href="#products">製品</a>
       <a class="hide-sm" href="#accuracy">精度</a>
-      <a class="hide-sm" href="#usage">使い方</a>
-      <a class="hide-sm" href="#coverage">対応範囲</a>
       <a class="hide-sm" href="#trust">セキュリティ</a>
       <a class="hide-sm" href="#trial">トライアル</a>
       <a class="for-pa" href="attorney/" data-attorney-gate>弁理士の方へ</a>
@@ -44,102 +42,97 @@
 
 <main id="top">
 
-<section class="h-hero" aria-labelledby="hero-title">
-  <div class="wrap hero-grid">
-    <div class="hero-lead">
-      <p class="h-eyebrow">開発部と知財部のためのプラットフォーム</p>
-      <h1 id="hero-title"><span>先行技術を調べ、</span><em><span>次の発明を考える。</span></em></h1>
-      <p class="tagline">先行技術の調査・分析から異分野のアイデア創出まで。</p>
-      <div class="h-btns">
-        <a class="h-btn fill" href="#trial">無料トライアルを見る <span aria-hidden="true">↓</span></a>
-        <a class="h-btn line" href="#products">製品を見る</a>
-      </div>
-    </div>
-    <figure class="verify-preview" aria-labelledby="preview-title">
-      <figcaption class="preview-heading" id="preview-title"><b>Verify</b><span>早見表の例</span></figcaption>
-      <div class="preview-body">
-        <div class="preview-claim">
-          <img src="../assets/verify-structure.png" alt="請求項の構造式">
-          <div><b>請求項1と先行文献 D1</b><span>一般式 F1 の技術要素を対比</span></div>
+<div class="home-first-screen">
+  <section class="h-hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-lead">
+        <p class="h-eyebrow">開発部と知財部のためのプラットフォーム</p>
+        <h1 id="hero-title"><span>先行技術との違いを<wbr>確かめる。</span><em><span>異分野の特許から<wbr>発想する。</span></em></h1>
+        <p class="tagline">特許の検索・分析から、研究テーマの探索まで。</p>
+        <div class="h-btns">
+          <a class="h-btn fill" href="#trial">無料トライアルを見る <span aria-hidden="true">↓</span></a>
+          <a class="h-btn line" href="#products">製品を見る</a>
         </div>
-        <dl class="preview-compare">
-          <div><dt>一般式の骨格</dt><dd>同じ範囲</dd></div>
-          <div><dt>環A</dt><dd class="is-narrower">文献のほうが狭い</dd></div>
-          <div><dt>置換基の定義</dt><dd>本願の範囲内</dd></div>
-        </dl>
-        <a class="preview-link" href="#screen">早見表と開示箇所を見る <span aria-hidden="true">↓</span></a>
       </div>
-    </figure>
-  </div>
-</section>
+      <figure class="verify-preview" aria-labelledby="preview-title">
+        <figcaption class="preview-heading" id="preview-title"><b>Verify</b></figcaption>
+        <div class="preview-body">
+          <div class="preview-claim">
+            <img src="../assets/verify-structure.png" alt="請求項の構造式">
+            <div><b>請求項1と先行文献 D1</b><span>一般式 F1 の技術要素を対比</span></div>
+          </div>
+          <dl class="preview-compare">
+            <div><dt>一般式の骨格</dt><dd>同じ範囲</dd></div>
+            <div><dt>環A</dt><dd class="is-narrower">文献のほうが狭い</dd></div>
+            <div><dt>置換基の定義</dt><dd>本願の範囲内</dd></div>
+          </dl>
+          <a class="preview-link" href="#screen">早見表と開示箇所を見る <span aria-hidden="true">↓</span></a>
+        </div>
+      </figure>
+    </div>
+  </section>
 
-<div class="pa-band">
-  <div class="wrap">
-    <p><b>弁理士・特許事務所の方へ</b>　弁理士業務での活用方法をご案内しています。</p>
-    <a class="btn" href="attorney/" data-attorney-gate>弁理士向けページを見る</a>
+  <div class="pa-band">
+    <div class="wrap">
+      <p><b>弁理士・特許事務所の方へ</b>　弁理士業務での活用方法をご案内しています。</p>
+      <a class="btn" href="attorney/" data-attorney-gate>弁理士向けページを見る</a>
+    </div>
   </div>
 </div>
 
 <section id="products" class="h-svc">
   <div class="wrap">
     <div class="h-head rv">
-      <h2 class="h-title">目的に合わせて選べる3つの製品</h2>
+      <h2 class="h-title">目的に合わせた製品ラインアップ</h2>
       <p class="h-sub">出願前の調査、他社公報の調査、研究テーマの探索。目的ごとに製品を使い分けます。</p>
     </div>
     <div class="h-tiles">
     <article class="h-tile prod rv" id="verify">
       <div class="tile-head">
-        <div class="tile-badge"><span class="tile-logo" aria-hidden="true">V</span><div><b>Verify</b><small>自社発明に対する先行技術調査・分析</small></div></div>
-        <h3>先行文献をピンポイントで検索。技術要素ごとに、開示・類似をリスト化。</h3>
+        <div class="tile-badge">
+          <span class="tile-logo" aria-hidden="true">V</span><b>Verify</b>
+        </div>
+        <small class="product-subtitle">自社発明に対する先行技術調査・分析</small>
+        <h3>発明案と先行文献を対比</h3>
       </div>
       <dl class="product-flow">
-        <div><dt>入力</dt><dd>請求項（明細書の添付も可）</dd></div>
-        <div><dt>結果</dt><dd>先行文献と技術要素の対比</dd></div>
+        <div><dt>入力</dt><dd>請求項 (明細書)</dd></div>
+        <div><dt>結果</dt><dd>先行文献リスト<br>対比表・レポート</dd></div>
       </dl>
-      <details class="product-details">
-        <summary>Verify の詳細</summary>
-        <div class="prob"><p class="lbl">課題</p><p>先行技術調査では、スキルがあっても検索・分類・対比に多くの時間がかかります。外国語文献や専門外の分野にまでは手が回りにくいのが実情です。</p></div>
-        <div class="prod-lists">
-          <div><p class="lbl">Verify がすること</p><ul><li>先行技術との対比を高い精度で作成</li><li>独自検索エンジンで、合致度の高い先行文献を選定</li><li>請求項に記載された技術を構造化・要素リスト化</li></ul></div>
-          <div><p class="lbl">Verify が役に立つこと</p><ul><li>発明アイデアの品質向上</li><li>知財コストの低減</li><li>開発部と知財部の共通プラットフォーム</li></ul></div>
-        </div>
-      </details>
     </article>
     <article class="h-tile prod rv" id="axe">
       <div class="tile-head">
-        <div class="tile-badge"><span class="tile-logo" aria-hidden="true">A</span><div><b>Axe</b><small>他社公報に対する先行技術調査・分析</small></div></div>
-        <h3>公報番号ひとつで、優先日前の先行文献と開示のある請求項をリスト化。</h3>
+        <div class="tile-badge">
+          <span class="tile-logo" aria-hidden="true">A</span><b>Axe</b>
+        </div>
+        <small class="product-subtitle">他社公報に対する先行技術調査・分析</small>
+        <h3>他社特許と先行文献を対比</h3>
       </div>
       <dl class="product-flow">
         <div><dt>入力</dt><dd>他社公報の番号</dd></div>
-        <div><dt>結果</dt><dd>先行文献と請求項の開示箇所</dd></div>
+        <div><dt>結果</dt><dd>請求項ごとの開示リスト</dd></div>
       </dl>
-      <details class="product-details">
-        <summary>Axe の詳細</summary>
-        <div class="prob"><p class="lbl">課題</p><p>他社公報の調査では、優先日より前の文献を探し、請求項ごとに対比する作業に多くの時間がかかります。限られた期間で、すべての請求項まで調べきるのは難しいのが実情です。</p></div>
-        <div class="prod-lists">
-          <div><p class="lbl">Axe がすること</p><ul><li>文献ごとに、開示のある請求項を開示箇所つきで一覧化</li><li>独自検索エンジンで、優先日より前の先行文献を選定</li><li>公報番号から、請求項・優先日・出願人を自動取得</li></ul></div>
-          <div><p class="lbl">Axe が役に立つこと</p><ul><li>調査の初動を短縮</li><li>調査コストの低減</li><li>開示箇所つきで共有できる文献リスト</li></ul></div>
-        </div>
-      </details>
     </article>
     <article class="h-tile prod rv" id="seed">
       <div class="tile-head">
-        <div class="tile-badge"><span class="tile-logo" aria-hidden="true">S</span><div><b>Seed</b><small>異分野統合アイデア創出</small></div></div>
-        <h3>改良の延長ではないテーマを、異分野の特許から。</h3>
+        <div class="tile-badge">
+          <span class="tile-logo" aria-hidden="true">S</span><b>Seed</b>
+        </div>
+        <small class="product-subtitle">異分野統合アイデア創出</small>
+        <h3>異分野調査からアイデア創出</h3>
       </div>
       <dl class="product-flow">
-        <div><dt>入力</dt><dd>やりたいこと、異分野（任意）</dd></div>
-        <div><dt>結果</dt><dd>異分野の特許をもとにしたアイデア案</dd></div>
+        <div><dt>入力</dt><dd>技術課題とKPI</dd></div>
+        <div><dt>結果</dt><dd>科学・工学に基づいた技術調査とアイデア集</dd></div>
       </dl>
-      <details class="product-details">
-        <summary>Seed の詳細</summary>
-        <div class="prob"><p class="lbl">課題</p><p>研究テーマは性能やコストの改良に集まり、競合の特許が集中する領域に入りがちです。異分野に手がかりがあっても、専門外の特許までは調べきれないのが実情です。</p></div>
-        <div class="prod-lists">
-          <div><p class="lbl">Seed がすること</p><ul><li>異分野の技術要素を組み合わせたアイデア案を作成</li><li>最大5つの異分野から特許を選定し、要素リスト化</li><li>やりたいことを科学論文で調査し、鍵になる要素を特定</li></ul></div>
-          <div><p class="lbl">Seed が役に立つこと</p><ul><li>改良の延長ではない研究テーマの探索</li><li>専門外の分野の知見を、発想の材料に</li><li>出典をたどれる、根拠つきのアイデア</li></ul></div>
-        </div>
-      </details>
+    </article>
+    <article class="h-tile prod upcoming rv" id="fto">
+      <div class="tile-badge"><b>FTO</b><span class="product-release">(2027年公開予定)</span></div>
+      <h3>自社製品と他社特許の調査分析</h3>
+    </article>
+    <article class="h-tile prod upcoming rv" id="graft">
+      <div class="tile-badge"><b>Graft</b><span class="product-release">(2027年公開予定)</span></div>
+      <h3>自社特許から、異分野の用途を見つける</h3>
     </article>
     </div>
   </div>
@@ -148,10 +141,10 @@
 <section id="screen" class="h-scr">
   <div class="wrap">
     <div class="h-head rv">
-      <h2 class="h-title">Verify の早見表</h2>
+      <h2 class="h-title">Verifyの対比表</h2>
       <p class="h-sub">請求項の要素、先行文献の要素リスト、開示箇所を1枚で確認できます。</p>
     </div>
-    <div class="scr rv" role="img" aria-label="Verify の早見表の図。1 本願請求項の要素、2 先行文献要素リスト、3 文献の本文の開示箇所。">
+    <div class="scr rv" role="img" aria-label="Verifyの対比表の図。1 本願請求項の要素、2 先行文献要素リスト、3 文献の本文の開示箇所。">
       <div class="scr-bar">
         <span class="scr-name">Verify</span>
         <span class="tab">入力</span><span class="tab">実行</span><span class="tab">ランドスケープ</span><span class="tab on">早見表</span><span class="tab">データベース</span><span class="tab">報告書</span>
@@ -221,37 +214,6 @@
   </div>
 </section>
 
-<section id="usage" class="h-use">
-  <div class="wrap">
-    <div class="h-head rv">
-      <h2 class="h-title">使い方</h2>
-    </div>
-    <div class="h-steps rv">
-      <div><p class="step-prod"><span class="tile-logo" aria-hidden="true">V</span>Verify</p><ol><li>請求項を入力（明細書の添付も可）</li><li>先行文献を検索</li><li>文献の数を確かめて実行</li><li>早見表と対比表を確認</li><li>報告書をPDFで保存</li></ol></div>
-      <div><p class="step-prod"><span class="tile-logo" aria-hidden="true">A</span>Axe</p><ol><li>公報番号を入力</li><li>技術領域を確認</li><li>分析を実行</li><li>文献ごとの一覧を確認</li><li>報告書をPDFで保存</li></ol></div>
-      <div><p class="step-prod"><span class="tile-logo" aria-hidden="true">S</span>Seed</p><ol><li>やりたいことと異分野（任意）を入力</li><li>分析を実行</li><li>アイデア案を確認</li><li>結果をPDFで保存</li></ol></div>
-    </div>
-  </div>
-</section>
-
-<section id="coverage" class="h-cov">
-  <div class="wrap">
-    <div class="h-head rv">
-      <h2 class="h-title">対応範囲</h2>
-    </div>
-    <dl class="h-cov-list rv">
-      <div><dt>電気化学</dt><dd>リチウムイオン電池、全固体電池、リチウム硫黄電池、燃料電池（SOFCを含む）、水電解</dd></div>
-      <div><dt>ロボット制御</dt><dd>産業用ロボット・ヒューマノイド、制御・調整系統</dd></div>
-      <div><dt>ドローン</dt><dd>ドローン・UAV</dd></div>
-      <div><dt>その他</dt><dd>医薬（低分子化合物・医薬組成物）、ポリマー、自動運転・ADAS、デジタルデータ処理、CCS、触媒・排気処理、核融合</dd></div>
-    </dl>
-    <div class="h-cov-notes rv">
-      <p>新しい技術領域は約1週間で追加できます。検索の対象は Google Patents の公開データ。英語の請求項・明細書がある公報（米国、欧州特許 EP、英語で公開された国際公開 WO など）は全文、ない公報（日本・中国など）は英語の要約と米国ファミリーを対象にします。請求項は日本語・英語で入力できます。</p>
-      <p>構造式を含む請求項は、商品ライセンス「ChemRead」で扱えます（画像・PDF・Word の構造式を AI で読み取り、先行文献の化合物・一般式・ポリマーと照合）。</p>
-    </div>
-  </div>
-</section>
-
 <section id="trust" class="h-sec">
   <div class="wrap">
     <div class="h-head rv">
@@ -259,69 +221,45 @@
       <p class="h-sub">出願前の発明を扱う前提で、保存・通信・削除を設計しています。</p>
     </div>
     <ul class="h-sec-grid rv">
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9.5z"/></svg><b>東京リージョン</b>Google Cloud上で稼働</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg><b>ZDR契約作業中</b>Claude・OpenAI と手続き中</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5"/><path d="M3.5 3.5l17 17"/></svg><b>ログに残さない</b>発明内容は記録しません</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg><b>30〜60分で自動削除</b>入力した発明・分析結果</li>
+      <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9.5z"/></svg>東京リージョン</b>Google Cloud上で稼働</li>
+      <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>ZDR契約作業中</b>Claude・OpenAI と手続き中</li>
+      <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5"/><path d="M3.5 3.5l17 17"/></svg>ログに残さない</b>発明内容は記録しません</li>
+      <li><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>30〜60分で自動削除</b>入力した発明・分析結果</li>
     </ul>
-    <p class="h-sec-warn rv">※ トライアル期間中は、新規の発明（出願前の発明）を入力しないでください。</p>
 
     <h3 class="h-sec-h rv">データを持たない・すぐ消す</h3>
     <div class="h-table rv">
       <table>
         <thead><tr><th>データ</th><th>置き場所</th><th>消すとき</th></tr></thead>
         <tbody>
-          <tr><td>入力した発明（請求項・明細書・構造式の画像・先行文献）</td><td data-l="置き場所：">サーバのメモリ上のみ（ディスクに保存しない）</td><td data-l="消すとき：">最後の操作から30〜60分</td></tr>
-          <tr><td>分析結果</td><td data-l="置き場所：">サーバ</td><td data-l="消すとき：">最後の操作から30〜60分</td></tr>
-          <tr><td>報告書・要素表・ISR・ツリー・ランドスケープ・注記付き文献・翻訳</td><td data-l="置き場所：">サーバ</td><td data-l="消すとき：">ログアウトしたとき。ログイン中も最後の操作から30〜60分</td></tr>
-          <tr><td>使い方の質問（AI チャット）</td><td data-l="置き場所：">画面のメモリ上のみ（サーバに保存しない）</td><td data-l="消すとき：">画面を閉じたとき・ログアウトしたとき</td></tr>
+          <tr><td>入力した発明</td><td data-l="置き場所：">サーバのメモリ上<br>サーバに保存しない</td><td data-l="消すとき：">ログアウトしたとき。最後の操作から30〜60分</td></tr>
+          <tr><td>分析結果</td><td data-l="置き場所：">サーバ上</td><td data-l="消すとき：">ログアウトしたとき。最後の操作から30〜60分</td></tr>
+          <tr><td>報告書・マップ</td><td data-l="置き場所：">サーバ上</td><td data-l="消すとき：">ログアウトしたとき。最後の操作から30〜60分</td></tr>
+          <tr><td>AI チャット</td><td data-l="置き場所：">サーバのメモリ上</td><td data-l="消すとき：">画面を閉じたとき・ログアウトしたとき</td></tr>
           <tr><td>異常を検知したとき</td><td data-l="置き場所：">—</td><td data-l="消すとき：">稼働中のデータをその場で消去</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="h-sec-note rv">例外：請求項から作った検索語（キーワード）だけは、Google Cloud（BigQuery）の仕様により、検索の記録として180日間残ります。第三者はアクセスできず、弊社も参照しません。</p>
-
-    <h3 class="h-sec-h rv">そのほかの対策</h3>
-    <ul class="h-sec-list rv">
-      <li>Google Cloud 東京リージョンで稼働。Google Cloud Armor で入口を保護し、通信は TLS で暗号化</li>
-      <li>発明内容はログに記録しない</li>
-      <li>Claude・OpenAI の API で利用（ZDR は契約作業中）。入力・出力は学習に使われない（不正利用の監視のため、各社の規約に定める期間、保持されることがある）。弊社も学習に使わない</li>
-      <li>会社ごとのアカウントでログインし、案件と分析結果はその会社だけが閲覧できる。弊社の運用者も画面から開けない。誰がいつ開いたかの記録を毎月お渡しする</li>
-      <li>不正アクセスが続く接続元は自動で遮断。異常を検知したら、通知と同時にシステムを自動で緊急停止</li>
-      <li>コンテナイメージ・設定・稼働中のアプリを、変更ごとに自動で検査</li>
-    </ul>
-    <p class="h-sec-note rv">詳しいセキュリティチェックリストは製品資料でお渡しします。<a href="mailto:info@patentforest.com">info@patentforest.com</a> までお問い合わせください。</p>
-
-    <div class="h-why rv">
-      <p class="h-why-q">なぜ、誤検知でも止めて消すのか</p>
+    <p class="h-sec-note rv">例外：検索語だけは、Google Cloudの仕様により、検索の記録として180日間残ります。第三者はアクセスできず、弊社も参照しません。</p>
+    <p class="h-sec-note rv">Claude・OpenAI の API で利用（ZDR は契約作業中）。入力・出力は学習に使われない（Claude は 30 日以内に削除、OpenAI は不正利用の監視のため最長 30 日保持。不正利用の疑いで検知された内容などは、より長く残ることがある）。弊社も学習に使わない。</p>
+    <div class="security-stop-note rv">
+      <h3>なぜ、誤検知でも止めて消すのか</h3>
       <p>AI を使ったサイバー攻撃が増え、攻撃の速さと量が人の対応を上回るようになっています。Patentforest が扱うのは出願前の発明です。万が一の流出がないよう、安全を最優先し、データはできるだけ持たず、異常の気配があればすぐに止めて消す設計にしています。誤検知でも停止・消去することがあり、その場合は実行中の分析のやり直しが必要になります。停止後の復旧には時間がかかる場合があります。</p>
     </div>
   </div>
 </section>
 
-<section id="trial" class="h-cta">
+<section id="trial" class="h-cta" aria-labelledby="plans">
   <div class="wrap">
-    <div class="h-head rv">
-      <h2 class="h-title">トライアル</h2>
+    <h2 class="h-cta-h rv" id="plans">提供形態</h2>
+    <div class="h-plans rv">
+      <div><h3>一般SaaS版</h3><p>ブラウザから利用。</p></div>
+      <div><h3>顧客サーバ版</h3><p>お客様のサーバ環境で稼働。<br>自社の技術領域に合わせて拡張できます。</p></div>
+      <div><h3>商品ライセンス</h3><p class="lic">Verify・Axe・Seed<span>＋ ChemRead</span></p><p>ChemRead：発明・先行文献の化学構造式の読み込みツール</p></div>
     </div>
-    <ol class="h-flow rv">
-      <li>トライアルライセンス契約書へのご合意</li>
-      <li>会社のアカウントの開設</li>
-      <li>管理者がメンバーを招待</li>
-      <li>ログインしてご利用開始</li>
-    </ol>
-    <p class="h-cta-text rv">無料クレジットで、Verify・Axe・Seed をお試しいただけます。社内のセキュリティチェックに追加の回数が必要な場合はご相談ください。</p>
-    <p class="h-cta-warn rv">※ トライアル期間中は、新規の発明（出願前の発明）を入力しないでください。</p>
     <div class="h-btns rv">
       <a class="h-btn fill" href="mailto:info@patentforest.com?subject=Patentforest%20%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%AB">トライアルについて問い合わせる</a>
       <a class="h-btn line" href="https://app.patentforest.com/?lang=ja">ログイン</a>
-    </div>
-
-    <h3 class="h-cta-h rv" id="plans">提供形態</h3>
-    <div class="h-plans rv">
-      <div><h3>一般SaaS版</h3><p>ブラウザから利用。請求項を入力するだけで、検索から分析、報告書の作成まで行います。</p></div>
-      <div><h3>顧客サーバ版</h3><p>お客様のサーバ環境で稼働。技術ライブラリーと分析ルールを、自社の技術領域に合わせて拡張できます。</p></div>
-      <div><h3>商品ライセンス</h3><p class="lic">Verify・Axe・Seed<span>＋ ChemRead</span></p><p>ChemRead：発明・先行文献の化学構造式の読み込みツール</p></div>
     </div>
     <p class="contact">お問い合わせ：<a href="mailto:info@patentforest.com">info@patentforest.com</a></p>
   </div>
