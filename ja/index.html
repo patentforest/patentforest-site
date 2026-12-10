@@ -20,7 +20,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/styles.css?v=40">
 <link rel="stylesheet" href="../assets/home.css?v=5">
-<link rel="stylesheet" href="home-refresh.css?v=22">
+<link rel="stylesheet" href="home-refresh.css?v=23">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="ja v2 pf-home-refresh">
@@ -243,7 +243,16 @@
       </table>
     </div>
     <p class="h-sec-note rv">例外：検索語だけは、Google Cloudの仕様により、検索の記録として180日間残ります。第三者はアクセスできず、弊社も参照しません。</p>
-    <p class="h-sec-note rv">Claude・OpenAI の API で利用（ZDR は契約作業中）。入力・出力は学習に使われない（Claude は 30 日以内に削除、OpenAI は不正利用の監視のため最長 30 日保持。不正利用の疑いで検知された内容などは、より長く残ることがある）。弊社も学習に使わない。</p>
+    <div class="h-sec-note h-ai-note rv">
+      <p>Claude・OpenAI の API で利用（ZDR は契約作業中）。</p>
+      <p class="h-ai-head">ZDR契約前</p>
+      <ul>
+        <li>入力・出力は学習に使われません</li>
+        <li>Claude は 30 日以内に削除</li>
+        <li>OpenAI は不正利用の監視のため最長 30 日保持<br>（不正利用の疑いで検知された内容などは、より長く残ることがあります）。</li>
+        <li>弊社も学習に使いません。</li>
+      </ul>
+    </div>
     <div class="security-stop-note rv">
       <h3>なぜ、誤検知でも止めて消すのか</h3>
       <p>AI を使ったサイバー攻撃が増え、攻撃の速さと量が人の対応を上回るようになっています。Patentforest が扱うのは出願前の発明です。万が一の流出がないよう、安全を最優先し、データはできるだけ持たず、異常の気配があればすぐに止めて消す設計にしています。誤検知でも停止・消去することがあり、その場合は実行中の分析のやり直しが必要になります。停止後の復旧には時間がかかる場合があります。</p>
