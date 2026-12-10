@@ -20,7 +20,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/styles.css?v=40">
 <link rel="stylesheet" href="../assets/home.css?v=5">
-<link rel="stylesheet" href="home-refresh.css?v=21">
+<link rel="stylesheet" href="home-refresh.css?v=22">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="ja v2 pf-home-refresh">
@@ -61,12 +61,17 @@
             <img src="../assets/verify-structure.png" alt="請求項の構造式">
             <div><b>請求項1と先行文献 D1</b><span>一般式 F1 の技術要素を対比</span></div>
           </div>
-          <dl class="preview-compare">
-            <div><dt>一般式の骨格</dt><dd>同じ範囲</dd></div>
-            <div><dt>環A</dt><dd class="is-narrower">文献のほうが狭い</dd></div>
-            <div><dt>置換基の定義</dt><dd>本願の範囲内</dd></div>
-          </dl>
-          <a class="preview-link" href="#screen">早見表と開示箇所を見る <span aria-hidden="true">↓</span></a>
+          <table class="preview-compare">
+            <thead>
+              <tr><th scope="col">本願発明</th><th scope="col">先行文献</th></tr>
+            </thead>
+            <tbody>
+              <tr class="claim-row"><th scope="colgroup" colspan="2">請求項1</th></tr>
+              <tr><td><span class="item"><span class="el a">a</span>一般式F1化合物骨格</span></td><td><span class="disc">開示</span></td></tr>
+              <tr><td><span class="item"><span class="el b">b</span>環Aの定義</span></td><td><span class="disc">開示</span></td></tr>
+              <tr><td><span class="item"><span class="el c">c</span>置換基の定義</span></td><td><span class="disc">開示</span></td></tr>
+            </tbody>
+          </table>
         </div>
       </figure>
     </div>
@@ -92,8 +97,7 @@
         <div class="tile-badge">
           <span class="tile-logo" aria-hidden="true">V</span><b>Verify</b>
         </div>
-        <small class="product-subtitle">自社発明に対する先行技術調査・分析</small>
-        <h3>発明案と先行文献を対比</h3>
+        <h3>自社発明に対する先行技術調査・分析</h3>
       </div>
       <dl class="product-flow">
         <div><dt>入力</dt><dd>請求項 (明細書)</dd></div>
@@ -105,8 +109,7 @@
         <div class="tile-badge">
           <span class="tile-logo" aria-hidden="true">A</span><b>Axe</b>
         </div>
-        <small class="product-subtitle">他社公報に対する先行技術調査・分析</small>
-        <h3>他社特許と先行文献を対比</h3>
+        <h3>他社公報に対する先行技術調査・分析</h3>
       </div>
       <dl class="product-flow">
         <div><dt>入力</dt><dd>他社公報の番号</dd></div>
@@ -118,8 +121,7 @@
         <div class="tile-badge">
           <span class="tile-logo" aria-hidden="true">S</span><b>Seed</b>
         </div>
-        <small class="product-subtitle">異分野統合アイデア創出</small>
-        <h3>異分野調査からアイデア創出</h3>
+        <h3>異分野統合アイデア創出</h3>
       </div>
       <dl class="product-flow">
         <div><dt>入力</dt><dd>技術課題とKPI</dd></div>
