@@ -20,6 +20,49 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css?v=40">
 <link rel="stylesheet" href="assets/home.css?v=5">
+<style>
+  .v2 .upcoming-product .release {
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 600;
+  }
+  .v2 .upcoming-product h3 {
+    margin-top: 16px;
+    font-size: clamp(23px, 2.1vw, 30px);
+    line-height: 1.3;
+  }
+  .v2 .product-diagram {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: stretch;
+    gap: 12px;
+    margin: auto 0 0;
+    padding-top: 24px;
+    text-align: center;
+  }
+  .v2 .product-diagram .node {
+    display: grid;
+    place-items: center;
+    padding: 14px 10px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--gray);
+    color: var(--navy);
+    font-size: clamp(16px, 1.35vw, 19px);
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .v2 .product-diagram .arrow {
+    align-self: center;
+    color: var(--teal-dark);
+    font-size: 24px;
+    line-height: 1;
+  }
+  @media (max-width: 480px) {
+    .v2 .product-diagram { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .v2 .product-diagram .arrow { justify-self: center; transform: rotate(90deg); }
+  }
+</style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="v2">
@@ -73,7 +116,7 @@
   <div class="wrap">
     <div class="h-head rv">
       <p class="h-eyebrow">Products</p>
-      <h2 class="h-title">What the three products solve</h2>
+      <h2 class="h-title">What each product helps you do</h2>
       <p class="h-sub">Pre-filing searches, searches on other companies' publications, and exploring research themes. Use the product that fits the job.</p>
     </div>
     <div class="h-tiles">
@@ -109,6 +152,24 @@
         <div><p class="lbl">What Seed does</p><ul><li>Builds idea proposals that combine technical elements from other fields</li><li>Selects patents from up to five other fields and lists their elements</li><li>Researches what you want to achieve in scientific papers and identifies the key elements</li></ul></div>
         <div><p class="lbl">Where Seed helps</p><ul><li>Exploring research themes beyond incremental improvement</li><li>Knowledge from unfamiliar fields as material for ideas</li><li>Ideas with sources you can trace</li></ul></div>
       </div>
+    </article>
+    <article class="h-tile upcoming-product rv" id="fto" aria-labelledby="fto-title">
+      <div class="tile-badge"><b>FTO</b><span class="release">Planned for 2027</span></div>
+      <h3 id="fto-title">Research and analysis of your products and other companies’ patents</h3>
+      <figure class="product-diagram" aria-label="Your products compared with other companies’ patents">
+        <span class="node">Your products</span>
+        <span class="arrow" aria-hidden="true">↔</span>
+        <span class="node">Other companies’ patents</span>
+      </figure>
+    </article>
+    <article class="h-tile upcoming-product rv" id="graft" aria-labelledby="graft-title">
+      <div class="tile-badge"><b>Graft</b><span class="release">Planned for 2027</span></div>
+      <h3 id="graft-title">Find uses for your patents in other fields</h3>
+      <figure class="product-diagram" aria-label="From your patents to applications in other fields">
+        <span class="node">Your patents</span>
+        <span class="arrow" aria-hidden="true">→</span>
+        <span class="node">Applications in other fields</span>
+      </figure>
     </article>
     </div>
   </div>
